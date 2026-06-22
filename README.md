@@ -1,4 +1,4 @@
-<img width="582" height="491" alt="{B31BDFF0-6040-4AF7-B90F-B5B7FE3B8221}" src="https://github.com/user-attachments/assets/cd0a8df9-214a-46d9-bc73-b651c8df8e64" />## Hi there 👋
+## Hi there 👋
 # 💫 About Me:
 🚀 Future AI Engineer | Data Engineer | Builder<br><br>I am an engineering student on a mission to master the foundations of software engineering, artificial intelligence, and data systems.<br><br>My vision is to build intelligent technologies that solve meaningful problems at scale, empower people, and create lasting impact.<br><br>Currently focused on Python, SQL, DSA, and AI while developing the skills required to become a world-class engineer.<br><br>⚡ I believe that consistency, curiosity, and relentless execution can turn ambitious dreams into reality.
 
